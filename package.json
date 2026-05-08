@@ -1,0 +1,29 @@
+{
+    "name": "peb_sound_test",
+    "author": "mollyjester",
+    "version": "1.0.0",
+    "keywords": [
+        "pebble-app"
+    ],
+    "private": true,
+    "pebble": {
+        "displayName": "Sound Test",
+        "uuid": "3f7a2b1e-5c4d-4e6a-8b9f-0d1e2f3a4b5c",
+        "sdkVersion": "3",
+        "targetPlatforms": [
+            "aplite",
+            "basalt",
+            "chalk",
+            "diorite",
+            "emery",
+            "flint",
+            "gabbro"
+        ],
+        "watchapp": {
+            "watchface": false
+        },
+        "resources": {
+            "media": []
+        }
+    }
+}
